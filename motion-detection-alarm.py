@@ -3,8 +3,7 @@ import numpy as np
 import time
 import pygame
 
-
-sound_file_path = r"C:\Users\USER\Downloads\testing.wav"
+sound_file_path = r"path/to/your/audio.wav"
 
 pygame.mixer.init()
 alarm_sound = pygame.mixer.Sound(sound_file_path)
